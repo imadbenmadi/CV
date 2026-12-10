@@ -1,0 +1,33 @@
+# Compiles the CV on every push to main and publishes it as the latest release.
+# Stable link used by both websites and the GitHub profile:
+#   https://github.com/imadbenmadi/CV/releases/latest/download/Imed_Benmadi_CV.pdf
+name: Build CV
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.tex', '.github/workflows/build.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile LaTeX
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: Imed_Benmadi_CV.tex
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: cv-${{ github.run_number }}
+          name: CV ${{ github.event.head_commit.timestamp || github.run_number }}
+          body: Built from ${{ github.sha }}.
+          files: Imed_Benmadi_CV.pdf
+          make_latest: true

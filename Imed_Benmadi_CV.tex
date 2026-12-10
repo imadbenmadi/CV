@@ -1,0 +1,181 @@
+%-------------------------
+% Resume in LaTeX — Software (v3)
+% Template: Jake Gutierrez (MIT), based on sb2nov/resume
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Keep the generated PDF machine-readable for ATS parsers
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{{#1\vspace{-2pt}}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+% Project heading: title + stack on the left, year on the right.
+% Keep the left column short; overlong stacks push the year off the page.
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & \small#2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Imed Benmadi} \\ \vspace{1pt}
+  \small +36 70 313 0769 $|$
+  \href{mailto:benmadi.imed@gmail.com}{\underline{benmadi.imed@gmail.com}} $|$
+  \href{https://www.linkedin.com/in/imed-eddine-b-4b5a72236/}{\underline{LinkedIn}} $|$
+  \href{https://github.com/imadbenmadi}{\underline{github.com/imadbenmadi}} $|$
+  \href{https://imadbenmadi.vercel.app/}{\underline{Portfolio}} $|$
+  Budapest, Hungary
+\end{center}
+
+%----------SUMMARY----------
+\section{Summary}
+\small{Application Developer and Data Science MSc student (graduating Jun. 2027) working on a production ERP used daily across manufacturing, purchasing, inventory and finance, mainly on backend logic, MongoDB data work and integrations. Building toward backend and data engineering: system design, distributed systems and streaming pipelines.}
+
+%----------EDUCATION----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Eötvös Loránd University (ELTE)}{Budapest, Hungary}
+    {MSc in Data Science}{Expected Jun. 2027}
+  \resumeSubheading
+    {Kasdi Merbah University}{Ouargla, Algeria}
+    {BSc in Computer Science}{Sep. 2021 -- Jun. 2024}
+\resumeSubHeadingListEnd
+
+%----------EXPERIENCE----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Diamond Diagnostics}{Budapest, Hungary}
+    {Application Developer}{Apr. 2026 -- Present}
+    \resumeItemListStart
+      \resumeItem{Built an AI-assisted OCR feature in the employee dashboard that splits large scanned-PDF batches into documents, classifies each by content and uploads it to the right record, replacing manual sorting.}
+      \resumeItem{Built a shipping-carrier integration: tracking links, rate loading, incoterm rules and address validation.}
+      \resumeItem{Planned and ran production MongoDB migrations, e.g. converting free-text user names on manufacturing orders into proper document references, with an audit export.}
+      \resumeItem{Traced and fixed data-integrity bugs with aggregation pipelines and cleanup scripts, such as invoice emails attaching outdated PDFs and fee logic that differed between the online store and the ERP.}
+      \resumeItem{Deliver reports, data exports and features for business teams (Angular, Node.js/TypeScript, MongoDB).}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Tech Mahindra}{Budapest, Hungary}
+    {Data Annotator -- Google Gemini Projects}{Aug. 2025 -- Mar. 2026}
+    \resumeItemListStart
+      \resumeItem{Evaluated AI assistant responses against quality guidelines to produce model training and evaluation data.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Disol -- Digital Solutions Agency}{Ouargla, Algeria}
+    {Co-Founder}{Jan. 2023 -- Sep. 2024}
+    \resumeItemListStart
+      \resumeItem{Co-founded a web agency while completing a BSc and led delivery of two platforms, each with an internal ERP and a trilingual client website; both are still in production.}
+      \resumeItem{\textbf{\href{https://healthpathglobal.com}{\underline{healthpathGlobal}}} (React, Node.js, MySQL): study-abroad agency ERP for courses, programmes and internships.}
+      \resumeItem{\textbf{\href{https://skate.dz/}{\underline{Skate}}} (Angular, Node.js, PostgreSQL): consulting-firm ERP for clients, contracts and training.}
+      \resumeItem{Designed a receipt-based payment verification and invoicing workflow for a market without reliable online payment.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {ENAGEO (National Enterprise of Geophysics)}{Hassi Messaoud, Algeria}
+    {Technical Intern -- IT \& Development}{Jun. 2022 -- Aug. 2022}
+    \resumeItemListStart
+      \resumeItem{Developed an internal system that processes operational reports and visualises truck movement and productivity.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------PROJECTS----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{\href{https://www.linkedin.com/posts/imed-eddine-b-4b5a72236_good-morning-yall-wanted-to-share-a-activity-7413790519727652864-i-ak}{\underline{FLEAD: Federated Learning for IoT Anomaly Detection}}} $|$ \emph{Kafka, Flink, Spark, PyTorch}}{2025}
+    \resumeItemListStart
+      \resumeItem{Built an end-to-end streaming system: Kafka ingestion, real-time per-device training in Flink, FedAvg aggregation in Spark, and TimescaleDB/Grafana monitoring.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{PCNME: Predictive Task Offloading for Vehicular IoT--Fog--Cloud Systems (MSc Thesis)}}{2026 -- Present}
+    \resumeItemListStart
+      \resumeItem{Designing a framework that places each stage of a vehicle's detection pipeline on device, fog or cloud, using an NSGA-II optimiser, a DQN agent and GPS-based handoff prediction.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{\href{https://github.com/imadbenmadi/AlgBlogs}{\underline{AlgBlogs: Blog Platform with Infrastructure as Code}}} $|$ \emph{Next.js, Terraform, AWS}}{2026}
+    \resumeItemListStart
+      \resumeItem{Provisioned AWS infrastructure (EC2, ECR, S3, CloudWatch) with Terraform and set up GitHub Actions CI/CD with keyless OIDC deployment and a shared multi-developer workflow.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------SKILLS----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages}{: TypeScript, JavaScript, Python, Java, C/C++, SQL} \\
+    \textbf{Backend \& Data}{: Node.js, Express.js, FastAPI, REST APIs, MongoDB, PostgreSQL, MySQL, Kafka, Flink, Spark} \\
+    \textbf{Frontend}{: Angular, React, Next.js} \quad
+    \textbf{Cloud \& DevOps}{: AWS, Terraform, Docker, GitHub Actions, Git} \\
+    \textbf{Spoken}{: Arabic (native), English (fluent), French (advanced), Hungarian (basic)}
+  }}
+\end{itemize}
+
+\end{document}
